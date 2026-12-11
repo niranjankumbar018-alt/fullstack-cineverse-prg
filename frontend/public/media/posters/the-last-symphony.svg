@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140c1c" />
+      <stop offset="55%" stop-color="#402153" />
+      <stop offset="100%" stop-color="#07070b" />
+    </linearGradient>
+    <radialGradient id="orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9" />
+      <stop offset="40%" stop-color="#c084fc" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="beam" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="transparent" />
+    </linearGradient>
+    <linearGradient id="vignette" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.1" />
+      <stop offset="65%" stop-color="#000000" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#050508" stop-opacity="0.96" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg)" />
+  <circle cx="480" cy="140" r="220" fill="#c084fc" fill-opacity="0.14" />
+  <circle cx="110" cy="700" r="210" fill="#f43f5e" fill-opacity="0.12" />
+  
+        <g stroke="#c084fc" stroke-linecap="round" stroke-width="4" stroke-opacity="0.6">
+          <line x1="210" y1="358" x2="210" y2="398" />
+          <line x1="240" y1="323" x2="240" y2="433" stroke="#f43f5e" />
+          <line x1="270" y1="288" x2="270" y2="468" />
+          <line x1="300" y1="258" x2="300" y2="498" stroke="#f43f5e" />
+          <line x1="330" y1="293" x2="330" y2="463" />
+          <line x1="360" y1="328" x2="360" y2="428" stroke="#f43f5e" />
+          <line x1="390" y1="353" x2="390" y2="403" />
+        </g>
+      
+  <rect width="600" height="900" fill="url(#vignette)" />
+  <rect x="24" y="24" width="552" height="852" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.5" />
+  <text x="300" y="72" text-anchor="middle" fill="#e2e8f0" fill-opacity="0.7" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="5">CINEVERSE ORIGINAL</text>
+  <text x="300" y="680" text-anchor="middle" fill="#ffffff" font-family="Outfit, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="2">THE LAST</text>
+  <text x="300" y="732" text-anchor="middle" fill="#ffffff" font-family="Outfit, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="2">SYMPHONY</text>
+  <line x1="210" y1="762" x2="390" y2="762" stroke="#c084fc" stroke-width="2" stroke-opacity="0.8" />
+  <text x="300" y="795" text-anchor="middle" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3">HEAR WHAT SILENCE HOLDS</text>
+  <text x="300" y="838" text-anchor="middle" fill="#c084fc" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="4">DRAMA • ROMANCE</text>
+</svg>
